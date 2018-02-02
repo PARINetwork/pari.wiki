@@ -13,6 +13,7 @@
 * We maintain these DLs on our end in some DB table.
 * For some of the notifications, we will need to store some templates. For example, we may have a template for email that gets sent to "articles-subscribers" when a new article is published. This template may have some placeholder variables which will get substituted with appropriate values when the event happens. 
 
+# Off-the-shelf systems:
 Feature | MailChimp | SendGrid | ConstantContact
 ---|---|---|---
 url | https://mailchimp.com | https://sendgrid.com | https://www.constantcontact.com
