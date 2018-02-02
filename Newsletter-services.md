@@ -7,9 +7,13 @@
 1. As an admin I need a newsletter service such that there are certain automated notifications that go out to selected group of emails based on events such as New Article Uploaded, New Face Uploaded, New Album uploaded, New Resource, New Translation uploaded.
 
 # Design ideas:
-* For each notification, we can create a "distribution list" - DL. So, when a web user subscribes for PARI's newsletter, they get added to a DL - say "newsletter-subscribers". When a web user subscribes for receiving notifications for "articles" only, they get added to DL - "articles-subscribers", etc.
-* We maintain these DLs on our end in some DB table.
-* For some of the notifications, we will need to store some templates. For example, we may have a template for email that gets sent to "articles-subscribers" when a new article is published. This template may have some placeholder variables which will get substituted with appropriate values when the event happens. 
+1. For each notification, we can create a "distribution list" - DL. So, when a web user subscribes for PARI's newsletter, they get added to a DL - say "newsletter-subscribers". When a web user subscribes for receiving notifications for "articles" only, they get added to a different DL - "articles-subscribers", etc.
+1. We maintain these DLs on our end in some DB table.
+1. For some of the notifications, we will need to store templates. For example, we may have a template for email that gets sent to "articles-subscribers" when a new article is published. This template may have some placeholder variables which will get substituted with appropriate values when the event happens. So, we may have following different templates:
+   1. new-article-uploaded-template : will be used to send email for "New article uploaded event".
+   1. new-article-published-template: will be used to send email to end-users  when a new article is published.
+   1. new-album-published-template: will be used to send email to end-users when a new album is published.
+etc.
 
 # Off-the-shelf systems:
 Feature | MailChimp | SendGrid | ConstantContact
