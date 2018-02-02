@@ -1,5 +1,3 @@
-# Newsletter services:
-
 # Requirements
 1. As an admin I need a newsletter service such that I am able to send bimonthly updates to around 2000 email addresses (increasing):
 * newsletter email count: ~ 4000/month
