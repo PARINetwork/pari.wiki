@@ -1,7 +1,7 @@
 # Requirements
 1. As an admin I need a newsletter service such that I am able to send bimonthly updates to around 2000 email addresses (increasing):
-1. 1. newsletter email count: ~ 4000/month (? needs clarification)
-1. 1. Ability to create email: Do we need any authoring tool for these emails?
+   1. newsletter email count: ~ 4000/month (? needs clarification)
+   1. Ability to create email: Do we need any authoring tool for these emails?
 1. As a webuser I need a newsletter such that I can subscribe to PARI's newsletter receive regular updates and bimonthly digest
 1. As a webuser I need a differentiated dialogue so I can receive only selected types of notifications -- article, face, album, resource, translation (in one or all language(s)
 1. As an admin I need a newsletter service such that there are certain automated notifications that go out to selected group of emails based on events such as New Article Uploaded, New Face Uploaded, New Album uploaded, New Resource, New Translation uploaded.
