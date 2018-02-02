@@ -11,7 +11,7 @@
 # Design ideas:
 * For each notification, we can create a "distribution list" - DL. So, when a web user subscribes for PARI's newsletter, they get added to a DL - say "newsletter-subscribers". When a web user subscribes for receiving notifications for "articles" only, they get added to DL - "articles-subscribers", etc.
 * We maintain these DLs on our end in some DB table.
-* For some of the notifications, we will need to store some templates. For example, we may have a template for email that gets sent to "articles-subscribers" when a new article is published. This template may have some placeholder variables which will get substituted with appropriate values when the event happens. Similar templat
+* For some of the notifications, we will need to store some templates. For example, we may have a template for email that gets sent to "articles-subscribers" when a new article is published. This template may have some placeholder variables which will get substituted with appropriate values when the event happens. 
 
 Feature | MailChimp | SendGrid | ConstantContact
 ---|---|---|---
@@ -19,9 +19,8 @@ url | https://mailchimp.com | https://sendgrid.com | https://www.constantcontact
 Programmable |
 Cost | Free for limited use, more features - 10$/month
 Email count limit | 2000 subscribers, 12000 emails/month for free.
-Maintain different DLs |
-Allow users to register for a DL |
+Ability to group subscribers in different DLs|
+Ability to create different templates for emails |
+Ability to substitute template placeholder values on demand |
 Report feature | Present |
 Ease of use
-
-DL: Distribution list. For each 
